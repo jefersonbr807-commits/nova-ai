@@ -1,0 +1,25 @@
+# Segredos e variáveis de ambiente (NUNCA commitar)
+.env
+*.env
+!.env.example
+
+# Node.js backend
+server/node_modules/
+server/dist/
+
+# Flutter / Android builds
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/build/
+app/android/.gradle/
+app/android/local.properties
+*.apk
+*.aab
+
+# Sistema e IDE
+.DS_Store
+*.log
+.vscode/
+.idea/

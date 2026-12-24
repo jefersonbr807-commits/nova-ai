@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Anel orbital estilizado -->
+    <path
+        android:pathData="M24,54 A30,13 0 1,0 84,54 A30,13 0 1,0 24,54 Z"
+        android:strokeWidth="2.8"
+        android:strokeColor="#66FFFFFF"
+        android:fillColor="#00000000" />
+    <!-- Estrela nova de 4 pontas -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,28 L60,48 L80,54 L60,60 L54,80 L48,60 L28,54 L48,48 Z" />
+    <!-- Ponto orbital luminoso -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M81,54 a3.2,3.2 0 1,0 6.4,0 a3.2,3.2 0 1,0 -6.4,0" />
+</vector>
